@@ -1,0 +1,10 @@
+{
+  "sample_rate_hz": 64000,
+  "channel": "vibration_1",
+  "window_samples": 16384,
+  "stride_samples": 16384,
+  "repetitions_per_condition": 20,
+  "development_conditions": ["N15_M07_F10", "N15_M01_F10", "N15_M07_F04"],
+  "heldout_condition": "N09_M07_F10",
+  "ece_bins": 10
+}
