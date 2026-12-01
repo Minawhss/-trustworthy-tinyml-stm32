@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.deps/
+.pytest_cache/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+results/*
+!results/README.md
+!results/per_bearing_results.csv
+*.mat
+*.rar
+*.npz
+*.tflite
